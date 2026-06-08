@@ -1,0 +1,7 @@
+spawn-at-startup "foot" "--server"
+spawn-at-startup "fcitx5" "-d" "-r"
+spawn-at-startup "gammastep" "-m" "wayland"
+spawn-at-startup "pipewire"
+spawn-at-startup "noctalia"
+
+spawn-sh-at-startup "dex -a -s ${XDG_CONFIG_HOME:-$HOME/.config}/autostart"
