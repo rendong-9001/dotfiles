@@ -1,0 +1,23 @@
+# Template file for 'brush'
+pkgname=brush
+version=0.5.0
+revision=1
+build_style=cargo
+make_install_args="--path brush"
+checkdepends="which"
+short_desc="Bash/POSIX-compatible shell implemented in Rust"
+maintainer="Orphaned <orphan@voidlinux.org>"
+license="MIT"
+homepage="https://brush.sh"
+changelog="https://github.com/reubeno/brush/blob/main/CHANGELOG.md"
+distfiles="https://github.com/reubeno/brush/archive/refs/tags/brush-shell-v${version}.tar.gz"
+checksum=c55a57d399112d5509b17518e756acb613886702bccfe9243ba2020a664fc066
+register_shell="/usr/bin/brush /bin/brush"
+
+alternatives="
+ sh:sh:/usr/bin/brush
+"
+
+post_install() {
+	vlicense LICENSE
+}

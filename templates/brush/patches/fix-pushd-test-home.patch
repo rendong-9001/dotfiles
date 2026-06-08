@@ -1,0 +1,11 @@
+--- a/brush-shell/tests/cases/compat/builtins/pushd_popd_dirs.yaml
++++ b/brush-shell/tests/cases/compat/builtins/pushd_popd_dirs.yaml
+@@ -102,7 +102,7 @@ cases:
+     stdin: |
+       cd /
+       pushd -n /usr >/dev/null
+-      pushd -n /tmp >/dev/null
++      pushd -n /var >/dev/null
+       pushd; echo "rc=$?"
+       pwd
+       pushd; echo "rc=$?"
