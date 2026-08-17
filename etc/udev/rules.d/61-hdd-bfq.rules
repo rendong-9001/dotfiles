@@ -1,0 +1,10 @@
+# HDD
+
+ACTION!="add|change", GOTO="hdd_bfq_end"
+SUBSYSTEM!="block", GOTO="hdd_bfq_end"
+KERNEL!="sd*", GOTO="hdd_bfq_end"
+ENV{DEVTYPE}!="disk", GOTO="hdd_bfq_end"
+
+ATTR{queue/rotational}=="1", ATTR{queue/scheduler}="bfq"
+
+LABEL="hdd_bfq_end"
